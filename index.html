@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Poker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <h1>Texas Hold'em</h1>
+        
+        <div id="table">
+            <div id="pot-container">
+                Pot: $<span id="pot-amount">0</span>
+            </div>
+
+            <div id="community-cards" class="card-container">
+                </div>
+
+            <div id="players-container">
+                <div id="player-1" class="player-area">
+                    <div class="player-info">
+                        <span class="player-name">Player</span>
+                        <span class="player-chips">$<span id="player-1-chips">0</span></span>
+                        <span id="player-1-status" class="player-status"></span>
+                    </div>
+                    <div id="player-1-cards" class="card-container"></div>
+                </div>
+
+                <div id="player-2" class="player-area">
+                    <div class="player-info">
+                        <span class="player-name">AI Opponent</span>
+                        <span class="player-chips">$<span id="player-2-chips">0</span></span>
+                         <span id="player-2-status" class="player-status"></span>
+                    </div>
+                    <div id="player-2-cards" class="card-container"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="controls">
+            <div id="message-box">Welcome to Frontend Poker!</div>
+            <div id="action-buttons">
+                <input type="range" id="bet-slider" min="1" max="100" value="10">
+                <span id="bet-amount-display">$10</span>
+                <button id="fold-button">Fold</button>
+                <button id="call-button">Call</button>
+                <button id="bet-button">Bet</button>
+            </div>
+             <button id="new-game-button">New Game</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

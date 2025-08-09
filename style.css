@@ -1,0 +1,147 @@
+body {
+    background-color: #3d6b3d;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#game-container {
+    text-align: center;
+}
+
+#table {
+    background-color: #0d470d;
+    border: 10px solid #5a3a22;
+    border-radius: 100px;
+    padding: 30px;
+    width: 800px;
+    min-height: 400px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    position: relative;
+}
+
+#pot-container {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    min-height: 95px; /* Height of a card */
+    margin: 20px 0;
+}
+
+.card {
+    background-color: white;
+    color: black;
+    width: 65px;
+    height: 95px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 5px;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.card.red {
+    color: #d90000;
+}
+
+.card.back {
+    background-color: #b30000;
+    color: #b30000;
+}
+
+
+#players-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.player-area {
+    width: 250px;
+    padding: 10px;
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+.player-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.player-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+.player-chips {
+    font-size: 16px;
+    color: #ffd700;
+}
+.player-status {
+    font-style: italic;
+    color: #ffbaba;
+    min-height: 20px;
+}
+
+
+#controls {
+    margin-top: 20px;
+}
+
+#message-box {
+    margin-bottom: 15px;
+    font-size: 18px;
+    min-height: 25px;
+}
+
+#action-buttons button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+}
+
+#action-buttons button:hover {
+    background-color: #45a049;
+}
+
+#action-buttons button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+#new-game-button {
+    margin-top: 10px;
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+#new-game-button:hover {
+    background-color: #d32f2f;
+}
+
+#bet-slider {
+    width: 200px;
+    vertical-align: middle;
+}
